@@ -47,8 +47,5 @@ Configure your PostgreSQL connection credentials before running the notebook.
 ### Enrollments Table
 ![Enrollments](screenshots/enrollments.png)
 
-### Database Relationships
-![Database Relationships](screenshots/database_relationships.png)
-
 ## Author
 Ewan Hamoh
