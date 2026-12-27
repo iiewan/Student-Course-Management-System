@@ -33,5 +33,22 @@ pip install -r requirements.txt
 
 Configure your PostgreSQL connection credentials before running the notebook.
 
+## Database Screenshots
+
+### Students Table
+![Students](screenshots/students.png)
+
+### Courses Table
+![Courses](screenshots/courses.png)
+
+### Instructors Table
+![Instructors](screenshots/instructors.png)
+
+### Enrollments Table
+![Enrollments](screenshots/enrollments.png)
+
+### Database Relationships
+![Database Relationships](screenshots/database_relationships.png)
+
 ## Author
 Ewan Hamoh
